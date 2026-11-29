@@ -1,0 +1,93 @@
+:root {
+  color: #213632;
+  background: #f9f7f2;
+  font-family: system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  line-height: 1.65;
+}
+
+body {
+  width: min(100% - 2.5rem, 46rem);
+  margin: 0 auto;
+}
+
+a {
+  color: #12594f;
+  text-underline-offset: .18em;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: .18rem;
+}
+
+header {
+  padding-block: 1.35rem 1rem;
+  border-bottom: 1px solid #d5dfd6;
+}
+
+.brand {
+  display: inline-block;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand span,
+h1 span,
+nav span {
+  display: block;
+}
+
+.brand span,
+nav span {
+  font-size: .8em;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1.1rem;
+  margin-top: .65rem;
+}
+
+nav a {
+  display: block;
+  min-height: 2.75rem;
+  padding: .2rem 0;
+}
+
+nav [aria-current="page"] {
+  font-weight: 700;
+}
+
+main {
+  margin-block: 2rem 3rem;
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.8rem, 6vw, 2.5rem);
+  line-height: 1.2;
+}
+
+h1 span {
+  margin-top: .35rem;
+  color: #465e57;
+  font-size: .58em;
+  font-weight: 500;
+}
+
+.cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}
+
+section {
+  margin-top: 1.7rem;
+}
+
+li + li {
+  margin-top: .65rem;
+}
