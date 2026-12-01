@@ -48,12 +48,12 @@
     }
 
     const loader = document.createElement("script");
-    loader.src = build + "4fa232dba647c3477f46ec3adc9bf7ef.loader.js";
+    loader.src = build + "3e0f3445c83aca961c3dcd6e5c69eebf.loader.js";
     loader.onerror = () => showError("Unity loader download failed.");
     loader.onload = () => createUnityInstance(canvas, {
-      dataUrl: build + "e741fd2d59b129bca15a5dbaf4913f83.data.unityweb",
+      dataUrl: build + "d971a4f6a29e44d6332418b6ba4196c3.data.unityweb",
       frameworkUrl: build + "005da86e8c1a69d8c7db832dbaa50fbe.framework.js.unityweb",
-      codeUrl: build + "d6b958b12301d01fabce0c94cac47840.wasm.unityweb",
+      codeUrl: build + "87d17308b8db8d9c67f74a214f41c137.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "Minshoki",
       productName: "Today's Camp",
